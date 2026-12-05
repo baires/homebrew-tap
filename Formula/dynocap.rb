@@ -4,7 +4,7 @@ class Dynocap < Formula
   desc "Local Linux microVM runtime for AI agents on macOS"
   homepage "https://github.com/baires/dynocap"
   url "https://github.com/baires/dynocap/releases/download/v0.4.0/dynocap-v0.4.0-darwin-arm64.tar.gz"
-  sha256 "be16ec044ae21bf576293f6e1b591528282057467c56e6a7d34e7321491a4bd7"
+  sha256 "733c5da80a0afc75551b5c95efd9297fda9e1a946ff2f1deb8fa019fbe80ce99"
   license "Apache-2.0"
 
   depends_on "e2fsprogs"
